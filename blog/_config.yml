@@ -1,0 +1,11 @@
+title: "Rgou's blog"
+subtitle: "Your past is not your potential."
+description: step by step
+author: Rgou
+language: zh-CN
+timezone: Asia/Shanghai
+url: https://rg-ut.github.io
+permalink: :year/:month/:day/:title/
+theme: butterfly
+skip_render:
+  - "img/**"
