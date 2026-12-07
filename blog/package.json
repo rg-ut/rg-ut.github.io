@@ -1,0 +1,25 @@
+{
+  "name": "rgou-blog",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "hexo clean && hexo generate && node scripts/copy-images.cjs",
+    "dev": "npm run build && hexo server"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "hexo": "7.3.0",
+    "hexo-generator-archive": "2.0.0",
+    "hexo-generator-category": "2.0.0",
+    "hexo-generator-index": "4.0.0",
+    "hexo-generator-tag": "2.0.0",
+    "hexo-renderer-marked": "7.0.1",
+    "hexo-renderer-pug": "3.0.0",
+    "hexo-renderer-stylus": "3.0.1",
+    "hexo-server": "3.0.0",
+    "hexo-theme-butterfly": "5.7.3"
+  },
+  "hexo": {
+    "version": "7.3.0"
+  },
+  "private": true
+}
